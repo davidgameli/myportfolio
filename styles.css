@@ -293,6 +293,30 @@ p { margin: 0 0 1em; }
 .work-link-strong { font-size: 1rem; }
 
 /* -------------------------------------------------------------
+   Text-forward work card (no media block)
+------------------------------------------------------------- */
+
+.work-item--text {
+    grid-column: 1 / -1;
+    display: block;
+}
+
+.work-item--text .work-body {
+    max-width: 70ch;
+}
+
+.work-stack {
+    margin: 16px 0 0;
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+.work-stack strong {
+    color: var(--ink);
+    font-weight: 600;
+}
+
+/* -------------------------------------------------------------
    Other websites — compact list
 ------------------------------------------------------------- */
 

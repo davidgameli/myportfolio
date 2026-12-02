@@ -188,17 +188,6 @@ p { margin: 0 0 1em; }
     margin-top: 20px;
 }
 
-.intro-media { margin-top: 28px; }
-
-.intro-media img {
-    width: 100%;
-    max-width: 320px;
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
-    border-radius: var(--radius);
-    border: 1px solid var(--line);
-}
-
 /* -------------------------------------------------------------
    Generic section
 ------------------------------------------------------------- */
@@ -292,25 +281,19 @@ p { margin: 0 0 1em; }
 .work-link::after { content: " ↗"; }
 .work-link-strong { font-size: 1rem; }
 
-/* -------------------------------------------------------------
-   Text-forward work card (no media block)
-------------------------------------------------------------- */
-
+/* Text-forward work card (no media block) */
 .work-item--text {
     grid-column: 1 / -1;
     display: block;
 }
-
 .work-item--text .work-body {
     max-width: 70ch;
 }
-
 .work-stack {
     margin: 16px 0 0;
     font-size: 0.85rem;
     color: var(--muted);
 }
-
 .work-stack strong {
     color: var(--ink);
     font-weight: 600;
@@ -453,18 +436,11 @@ p { margin: 0 0 1em; }
     }
     .nav-menu li a:hover { background: var(--bg-alt); }
 
-    /* Intro: two columns, generous gap, image aligned right */
+    /* Intro: text-only, comfortably narrow */
     .intro { padding: 80px 0 56px; }
     .intro-grid {
-        display: grid;
-        grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
-        gap: 64px;
-        align-items: center;
-    }
-    .intro-media { margin-top: 0; justify-self: end; }
-    .intro-media img {
-        max-width: 360px;
-        border-radius: 16px;
+        display: block;
+        max-width: 62ch;
     }
     .lead { font-size: 1.1rem; }
 
